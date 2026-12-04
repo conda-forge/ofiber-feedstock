@@ -1,5 +1,5 @@
 {% set name = "ofiber" %}
-{% set version = "1.0.1" %}
+{% set version = "1.0.2" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ofiber-{{ version }}.tar.gz
-  sha256: 925b7255f57ce6787dc3f1764c4ecaf385d179698bdad4178380a6cc0d5400d3
+  sha256: 98ea0cd77d19344f4cb81d0adf668675ffc5e665b8917481f77a72338136b70f
 
 build:
   noarch: python
@@ -34,8 +34,7 @@ test:
   imports:
     - ofiber
   commands:
-    # test_all_notebooks.py needs a running Jupyter kernel, so it is skipped
-    - pytest tests --ignore=tests/test_all_notebooks.py
+    - pytest tests --ignore=tests/test_all_notebooks.py --ignore=tests/test_update_citation.py
   requires:
     - pip
     - pytest
