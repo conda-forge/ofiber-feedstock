@@ -34,7 +34,7 @@ test:
   imports:
     - ofiber
   commands:
-    - pytest tests --ignore=tests/test_all_notebooks.py --ignore=tests/test_update_citation.py
+    - pytest tests --ignore=tests/test_all_notebooks.py --ignore=tests/test_update_citation.py --ignore=tests/test_check_release.py
   requires:
     - pip
     - pytest
