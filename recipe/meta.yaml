@@ -1,5 +1,5 @@
 {% set name = "ofiber" %}
-{% set version = "1.0.2" %}
+{% set version = "1.1.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ofiber-{{ version }}.tar.gz
-  sha256: 98ea0cd77d19344f4cb81d0adf668675ffc5e665b8917481f77a72338136b70f
+  sha256: 2688519d92355eb8a4a6ac77f3d59a2fd510efde762b486b47176a62b49a6a48
 
 build:
   noarch: python
